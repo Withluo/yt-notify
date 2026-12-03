@@ -5,9 +5,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 CHANNELS = {
-    "FREYU": "UCSmsidITCB--D0IPWuIkatA",
-    "JudeHigh": "UC4Uw_YzBBg0LuLSx9EMgSwA",
-    "LookOut1D": "UCIdf9KXuD-RrWdkkdyoQZpg",
+    "polyester.mp4": "UC3G9Jw2Jn6L_14mYzcf2rbA",
 }
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 BARK_KEY = os.environ.get("BARK_KEY", "").strip()
